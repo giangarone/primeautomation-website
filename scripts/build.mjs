@@ -17,10 +17,12 @@ const html = value => value.replace(/[&<>"']/g, char => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
 })[char]);
 
-function link({ label, href }, style = 'text-link') {
+const chevronDownIcon = '<svg viewBox="0 0 16 16" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.25 8 10.25 12 6.25"/></svg>';
+
+function link({ label, href }, style = 'text-link', icon = '→') {
   const localPath = paths.get(href);
   const target = localPath ? `../..${localPath}/` : href;
-  return `<a class="${style}" href="${html(target)}">${html(label)}<span aria-hidden="true">→</span></a>`;
+  return `<a class="${style}" href="${html(target)}">${html(label)}<span aria-hidden="true">${icon}</span></a>`;
 }
 
 function table([columns, ...rows], sectionId) {
@@ -150,7 +152,9 @@ ${schema}
             ${renderItems(hero.intro)}
           </div>
           <div class="hero-actions">
-            ${hero.actions.map((action, i) => link(action, i === 0 ? 'button button--primary' : 'button button--secondary')).join('\n            ')}
+            ${hero.actions.map((action, i) => (i === 0
+              ? link(action, 'button button--primary')
+              : link(action, 'button button--secondary', chevronDownIcon))).join('\n            ')}
           </div>
         </div>
       </div>

@@ -288,12 +288,16 @@ a {
   font-size: 1.05em;
 }
 
+:is(.button, .text-link) span svg {
+  display: block;
+}
+
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
-  :is(.button, .text-link) span {
+  :is(.button, .text-link):not(.button--secondary) span {
     transition: transform 160ms ease-out;
   }
 
-  :is(.button, .text-link):hover span {
+  :is(.button, .text-link):not(.button--secondary):hover span {
     transform: translateX(3px);
   }
 }
