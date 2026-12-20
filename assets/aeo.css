@@ -119,28 +119,19 @@ a {
 .hero::before {
   position: absolute;
   z-index: -1;
-  inset-block: 0;
-  inset-inline-end: 0;
-  inline-size: min(57%, 55rem);
+  inset-block-end: -1rem;
+  inset-inline: 0;
+  block-size: clamp(12rem, 22vw, 20rem);
   background:
-    radial-gradient(ellipse 35% 36% at 37% 34%, #f58546, transparent),
-    radial-gradient(ellipse 35% 36% at 67% 31%, #fa4749, transparent),
-    radial-gradient(ellipse 39% 43% at 53% 64%, #f95fe0, transparent),
-    radial-gradient(ellipse 39% 44% at 83% 67%, #5977e0, transparent);
-  filter: blur(clamp(24px, 3vw, 44px));
-  mask-image:
-    linear-gradient(to right, transparent 4%, #000 52% 86%, transparent),
-    linear-gradient(to bottom, transparent, #000 18% 80%, transparent);
-  mask-composite: intersect;
-  opacity: .82;
+    radial-gradient(ellipse 31% 72% at 83% 109%, #f58546, transparent),
+    radial-gradient(ellipse 30% 77% at 62% 116%, #fa4749, transparent),
+    radial-gradient(ellipse 29% 79% at 39% 108%, #f95fe0, transparent),
+    radial-gradient(ellipse 34% 76% at 13% 112%, #5977e0, transparent);
+  filter: blur(clamp(17px, 2.4vw, 36px));
+  mask-image: linear-gradient(to right, transparent, #000 12% 88%, transparent);
+  opacity: .68;
   pointer-events: none;
   content: "";
-}
-
-@media (max-width: 1350px) {
-  .hero::before {
-    opacity: .46;
-  }
 }
 
 .tagline {
@@ -511,13 +502,6 @@ a {
 @media (max-width: 900px) {
   :root {
     --anchor-offset: 65px;
-  }
-
-  .hero::before {
-    inset-block-end: auto;
-    inline-size: min(100%, 37rem);
-    block-size: clamp(15rem, 66vw, 32rem);
-    opacity: .42;
   }
 
   .reading-layout {
