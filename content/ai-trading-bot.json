@@ -1,0 +1,243 @@
+{
+  "canonical": "https://www.primeautomation.ai/products/ai-trading-bot",
+  "title": "AI Trading Bot Builder & Backtesting | Prime Automation",
+  "description": "Build AI-powered trading bots from plain language to backtest strategies, review walk-forward results and deploy compatible bots with Prime Automation.",
+  "hero": {
+    "heading": "AI Trading Bots Built Around Your Strategy",
+    "tagline": "Describe it. Test it. Automate it.",
+    "intro": [
+      "Turn your trading ideas into automated strategies without writing code. Prime Automation combines AI-powered strategy generation, historical testing, a browsable strategy library and supported live deployment in one platform. Create your own bot or explore strategies built by other traders."
+    ],
+    "actions": [
+      {
+        "label": "Start Building With AI",
+        "href": "https://api.primeautomation.ai/integrations/chartprime/login"
+      },
+      {
+        "label": "Explore No-Code Building",
+        "href": "https://www.primeautomation.ai/products/no-code-builder"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "What Is an AI Trading Bot?",
+      "items": [
+        "An AI trading bot uses artificial intelligence to help develop, evaluate or operate trading strategies. Prime Automation uses AI to translate natural-language instructions into trading logic, runs historical and walk-forward tests, and lets users deploy compatible strategies through connected accounts. AI helps build strategies; it does not predict market outcomes with certainty."
+      ],
+      "id": "overview",
+      "rail": "Overview"
+    },
+    {
+      "heading": "Two Powerful Ways to Build",
+      "items": [
+        {
+          "layout": "cards",
+          "topics": [
+            {
+              "heading": "Quant Studio — Build What You Have in Mind",
+              "items": [
+                "Already know your strategy? Describe the conditions and rules you want. Quant Studio generates the logic for you to inspect and test, reducing the programming work between concept and research."
+              ]
+            },
+            {
+              "heading": "Autobuild — Explore More Possibilities",
+              "items": [
+                "Start with a broader concept and let Autobuild research and test variations. Compare the resulting strategy records to understand how different rule sets behaved across historical conditions."
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "two-powerful-ways-to-build",
+      "rail": "Ways to build"
+    },
+    {
+      "heading": "From Idea to Automated Execution",
+      "items": [
+        {
+          "layout": "steps",
+          "topics": [
+            {
+              "heading": "Describe",
+              "items": [
+                "Tell the AI Builder what you want the strategy to evaluate in plain language."
+              ]
+            },
+            {
+              "heading": "Generate",
+              "items": [
+                "Review the generated strategy logic and check that it reflects your intended conditions."
+              ]
+            },
+            {
+              "heading": "Test",
+              "items": [
+                "Examine backtests, walk-forward results, trade history and drawdowns before going live."
+              ]
+            },
+            {
+              "heading": "Deploy",
+              "items": [
+                "Connect a supported account and launch compatible strategies when you're ready to proceed."
+              ]
+            },
+            {
+              "heading": "Monitor",
+              "items": [
+                "View balance, P&L and open and closed trades from one dashboard."
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Start Building Your Strategy",
+          "href": "https://api.primeautomation.ai/integrations/chartprime/login"
+        }
+      ],
+      "id": "from-idea-to-automated-execution",
+      "rail": "Automation workflow"
+    },
+    {
+      "heading": "Start With a Bot That Already Has a Test Record",
+      "items": [
+        "Don't want to start with a blank prompt? Browse public strategies and examine their historical and forward-test records. Review the rules, trade history and risk characteristics before choosing a compatible bot to subscribe to and deploy.",
+        {
+          "label": "Explore Available Strategies",
+          "href": "https://api.primeautomation.ai/integrations/chartprime/login"
+        }
+      ],
+      "id": "start-with-a-bot-that-already-has-a-test-record",
+      "rail": "Strategy library"
+    },
+    {
+      "heading": "Build AI Strategies Across Trading Use Cases",
+      "items": [
+        {
+          "layout": "cards",
+          "topics": [
+            {
+              "heading": "DCA Trading",
+              "items": [
+                "Research recurring purchases or conditional position additions with defined allocation rules.",
+                {
+                  "label": "Explore DCA Trading Bots",
+                  "href": "https://www.primeautomation.ai/use-cases/dca-bot"
+                }
+              ]
+            },
+            {
+              "heading": "Grid Trading",
+              "items": [
+                "Explore range-based rules and test how they behave when the market breaks its range.",
+                {
+                  "label": "Explore Grid Trading Bots",
+                  "href": "https://www.primeautomation.ai/use-cases/grid-bot"
+                }
+              ]
+            },
+            {
+              "heading": "Futures Trading",
+              "items": [
+                "Build and evaluate futures strategies for eligible CME contracts through TradeStation.",
+                {
+                  "label": "Explore Futures Trading Bots",
+                  "href": "https://www.primeautomation.ai/use-cases/futures-bot"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "build-ai-strategies-across-trading-use-cases",
+      "rail": "Use cases"
+    },
+    {
+      "heading": "Manage Strategies With Your AI Assistant",
+      "items": [
+        "Connect Prime Automation to ChatGPT or Claude through its AI connector. Ask about portfolio activity, strategy performance and open positions. For eligible AI Builder strategies, review supported management actions before approving live changes. Available actions and permissions depend on the account and strategy type.",
+        {
+          "label": "Explore the AI Connector",
+          "href": "https://www.primeautomation.ai/ai-connector"
+        }
+      ],
+      "id": "manage-strategies-with-your-ai-assistant",
+      "rail": "AI connector"
+    },
+    {
+      "heading": "Access Crypto, Stocks and Futures From One Platform",
+      "items": [
+        "Prime Automation advertises BloFin for crypto and TradeStation for eligible U.S. stocks and CME futures. Connect your own supported account and monitor compatible deployed strategies in one place."
+      ],
+      "id": "access-crypto-stocks-and-futures-from-one-platform",
+      "rail": "Supported markets"
+    },
+    {
+      "heading": "See How Prime Automation Compares",
+      "items": [
+        "Prime Automation brings AI-assisted strategy development, testing and compatible multi-market deployment together. Compare its workflow with established crypto bot platforms.",
+        {
+          "label": "Compare Prime Automation vs 3Commas",
+          "href": "https://www.primeautomation.ai/compare/primeautomation-vs-3commas"
+        }
+      ],
+      "id": "see-how-prime-automation-compares",
+      "rail": "Comparison"
+    },
+    {
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "question": "Can AI create a trading bot for me?",
+          "items": [
+            "Yes. Prime Automation's AI Builder generates strategy logic from a natural-language description. Review the rules and supported behavior before deployment."
+          ]
+        },
+        {
+          "question": "Do I need coding experience?",
+          "items": [
+            "No. You can begin with plain-language instructions and review the resulting strategy and test record."
+          ]
+        },
+        {
+          "question": "What is the difference between Quant Studio and Autobuild?",
+          "items": [
+            "Quant Studio starts with a specified rule set. Autobuild researches multiple variations of a broader idea."
+          ]
+        },
+        {
+          "question": "Can I backtest AI trading bots?",
+          "items": [
+            "Yes. Prime Automation provides historical backtesting and walk-forward testing to help examine strategy behavior before activation."
+          ]
+        },
+        {
+          "question": "Can AI trading bots run live?",
+          "items": [
+            "Compatible strategies can be deployed through eligible supported accounts and monitored through the dashboard."
+          ]
+        },
+        {
+          "question": "Does an AI trading bot guarantee profits?",
+          "items": [
+            "No. AI-generated rules can make errors, and automated strategies can lose money. Historical and walk-forward results do not ensure live returns."
+          ]
+        }
+      ],
+      "id": "faq",
+      "rail": "FAQs"
+    },
+    {
+      "heading": "Turn Your Next Idea Into an AI Trading Bot",
+      "items": [
+        "Describe a strategy, explore variations, review the test record and build an automated workflow with Prime Automation.",
+        {
+          "label": "Get Started With Prime Automation",
+          "href": "https://api.primeautomation.ai/integrations/chartprime/login"
+        }
+      ],
+      "id": "get-started"
+    }
+  ],
+  "disclaimer": "Trading involves risk, including possible loss of capital. Automated strategies can lose money. Historical and forward-tested results are not guarantees of future performance. Prime Automation is trading software, not personalized investment advice."
+}

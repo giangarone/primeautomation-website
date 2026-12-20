@@ -1,0 +1,169 @@
+{
+  "canonical": "https://www.primeautomation.ai/use-cases/futures-bot",
+  "title": "AI Futures Trading Bot Builder | Prime Automation",
+  "description": "Build, backtest and deploy compatible futures trading strategies through TradeStation with Prime Automation's AI-powered trading bot builder.",
+  "hero": {
+    "heading": "AI Futures Trading Bot Builder",
+    "tagline": "From strategy idea to automated futures execution.",
+    "intro": [
+      "Develop a systematic futures strategy without writing the code yourself. Prime Automation combines AI strategy generation, historical and walk-forward testing, supported TradeStation deployment and portfolio monitoring in one platform."
+    ],
+    "actions": [
+      {
+        "label": "Start Building a Futures Strategy",
+        "href": "https://api.primeautomation.ai/integrations/chartprime/login"
+      },
+      {
+        "label": "Explore the AI Trading Bot",
+        "href": "https://www.primeautomation.ai/products/ai-trading-bot"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "What Is a Futures Trading Bot?",
+      "items": [
+        "A futures trading bot evaluates defined trading conditions and manages orders for eligible futures contracts through a compatible connection. Prime Automation helps traders generate strategy logic, review historical performance and deploy supported CME futures strategies through TradeStation. Futures involve margin and may result in substantial losses, including from leverage."
+      ],
+      "id": "overview",
+      "rail": "Overview"
+    },
+    {
+      "heading": "Build Around Your Own Trading Rules",
+      "items": [
+        {
+          "layout": "cards",
+          "topics": [
+            {
+              "heading": "Define the Logic",
+              "items": [
+                "Describe the market conditions, intended directional behavior, entry criteria and exit rules. Quant Studio translates a specific idea into strategy logic; Autobuild explores variations."
+              ]
+            },
+            {
+              "heading": "Evaluate Across Market Conditions",
+              "items": [
+                "Review the historical trade record, drawdowns and walk-forward results. Examine how the strategy behaved during different volatility and trend regimes, not just favorable periods."
+              ]
+            },
+            {
+              "heading": "Deploy Through TradeStation",
+              "items": [
+                "Connect an eligible TradeStation account to deploy supported U.S. futures strategies. Verify contract availability, account permissions and order support before activating a strategy."
+              ]
+            },
+            {
+              "heading": "Monitor in One Dashboard",
+              "items": [
+                "Follow balances, open and closed trades and strategy performance. Understand available pause and position-close controls before running a live strategy."
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "build-around-your-own-trading-rules",
+      "rail": "Strategy rules"
+    },
+    {
+      "heading": "Build Futures Strategies Without Programming",
+      "items": [
+        "Your market knowledge can be the starting point. Use natural-language instructions rather than writing your own trading code, and review the generated rules before deploying.",
+        {
+          "label": "Explore the No-Code Bot Builder",
+          "href": "https://www.primeautomation.ai/products/no-code-builder"
+        }
+      ],
+      "id": "build-futures-strategies-without-programming",
+      "rail": "No-code building"
+    },
+    {
+      "heading": "Traditional Futures vs. Crypto Perpetuals",
+      "items": [
+        "Traditional futures typically have expiration dates and contract specifications. Crypto perpetual contracts generally have no conventional expiry and can involve funding payments. Both may involve leverage; each has distinct account, margin, pricing and execution requirements. A strategy designed for one market should not be assumed compatible with the other."
+      ],
+      "id": "traditional-futures-vs-crypto-perpetuals",
+      "rail": "Futures vs. perpetuals"
+    },
+    {
+      "heading": "Explore Other Trading Automation Workflows",
+      "items": [
+        {
+          "layout": "cards",
+          "topics": [
+            {
+              "heading": "Dollar-Cost Averaging",
+              "items": [
+                "Research recurring or conditional position additions with defined exposure rules.",
+                {
+                  "label": "Explore DCA Trading Bots",
+                  "href": "https://www.primeautomation.ai/use-cases/dca-bot"
+                }
+              ]
+            },
+            {
+              "heading": "Grid Trading",
+              "items": [
+                "Research range-based trading logic and evaluate how it behaves when a market breaks the range.",
+                {
+                  "label": "Explore Grid Trading Bots",
+                  "href": "https://www.primeautomation.ai/use-cases/grid-bot"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "explore-other-trading-automation-workflows",
+      "rail": "Other strategies"
+    },
+    {
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "question": "Can Prime Automation trade futures automatically?",
+          "items": [
+            "Yes, Prime Automation advertises supported CME futures deployment through TradeStation. Account, contract and order eligibility vary."
+          ]
+        },
+        {
+          "question": "Can I test a futures strategy before going live?",
+          "items": [
+            "Yes. The AI Builder supports historical and walk-forward testing, which can help you examine the behavior of defined rules before deployment."
+          ]
+        },
+        {
+          "question": "Can I create long and short futures strategies?",
+          "items": [
+            "The generated logic and venue must support the intended directional behavior, order types and account permissions."
+          ]
+        },
+        {
+          "question": "Do futures stop rules eliminate trading risk?",
+          "items": [
+            "No. Leverage, gaps, slippage, liquidation and execution interruptions can cause substantial losses even with stop rules."
+          ]
+        },
+        {
+          "question": "Can I automate Binance or Bybit perpetual futures?",
+          "items": [
+            "Direct Binance and Bybit live execution has not been confirmed. Prime Automation's advertised crypto and traditional futures deployments use supported venues; check current coverage before connecting."
+          ]
+        }
+      ],
+      "id": "faq",
+      "rail": "FAQs"
+    },
+    {
+      "heading": "Develop Your Next Futures Strategy",
+      "items": [
+        "Turn your idea into trading logic, examine the testing record and deploy compatible strategies through Prime Automation.",
+        {
+          "label": "Get Started With Prime Automation",
+          "href": "https://api.primeautomation.ai/integrations/chartprime/login"
+        }
+      ],
+      "id": "get-started"
+    }
+  ],
+  "disclaimer": "Trading involves risk, including possible loss of capital. Automated strategies can lose money. Historical and forward-tested results are not guarantees of future performance. Prime Automation is trading software, not personalized investment advice."
+}

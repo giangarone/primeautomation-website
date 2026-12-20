@@ -1,0 +1,203 @@
+{
+  "canonical": "https://www.primeautomation.ai/products/no-code-builder",
+  "title": "No-Code Trading Bot Builder | Prime Automation",
+  "description": "Build trading bots without programming. Describe your strategy, generate rules with AI, review backtests and deploy compatible bots with Prime Automation.",
+  "hero": {
+    "heading": "No-Code Trading Bot Builder",
+    "tagline": "Build a trading bot without writing the code yourself",
+    "intro": [
+      "Build automated trading strategies without starting from a blank code editor. Describe the logic in your own words, let Prime Automation's AI Builder generate the strategy, and review its results before deciding whether to deploy."
+    ],
+    "actions": [
+      {
+        "label": "Build a Trading Bot",
+        "href": "https://api.primeautomation.ai/integrations/chartprime/login"
+      },
+      {
+        "label": "Explore AI Bot Features",
+        "href": "https://www.primeautomation.ai/products/ai-trading-bot"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "What Is a No-Code Trading Bot Builder?",
+      "items": [
+        "A no-code trading bot builder allows traders to create automated strategy logic without manually programming. Prime Automation uses natural-language AI generation rather than a traditional drag-and-drop editor, with historical and walk-forward testing and compatible live deployment."
+      ],
+      "id": "overview",
+      "rail": "Overview"
+    },
+    {
+      "heading": "Go From Plain Language to Trading Logic",
+      "items": [
+        {
+          "layout": "steps",
+          "topics": [
+            {
+              "heading": "Explain What You Want to Research",
+              "items": [
+                "Describe a market, timeframe and the conditions your strategy should evaluate. Define intended entry, exit and exposure rules in language you understand."
+              ]
+            },
+            {
+              "heading": "Choose How You Want to Build",
+              "items": [
+                "Quant Studio converts a specific rule set into a testable strategy. Autobuild explores variations of a broader concept and compares their test records."
+              ]
+            },
+            {
+              "heading": "Check the Generated Strategy",
+              "items": [
+                "Inspect the output, make sure the logic matches your instructions and identify unexpected assumptions before interpreting results."
+              ]
+            },
+            {
+              "heading": "Test Before Running Live",
+              "items": [
+                "Evaluate backtests and walk-forward results. Explore historical trades, drawdowns and periods where the rules did not perform as expected."
+              ]
+            },
+            {
+              "heading": "Deploy and Monitor",
+              "items": [
+                "Deploy compatible strategies through supported accounts and view trading activity in the Prime Automation dashboard."
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "go-from-plain-language-to-trading-logic",
+      "rail": "Build and test"
+    },
+    {
+      "heading": "No-Code Strategy Development, Not a Drag-and-Drop Puzzle",
+      "items": [
+        "A visual rule editor can require you to translate trading ideas into a series of individual blocks. Prime Automation starts with the idea itself. Use plain language to express the strategy and examine generated logic and tests in one workflow.",
+        {
+          "label": "Discover AI Trading Bots",
+          "href": "https://www.primeautomation.ai/products/ai-trading-bot"
+        }
+      ],
+      "id": "no-code-strategy-development-not-a-drag-and-drop-puzzle",
+      "rail": "How no-code works"
+    },
+    {
+      "heading": "What Trading Bots Can You Research?",
+      "items": [
+        {
+          "layout": "cards",
+          "topics": [
+            {
+              "heading": "DCA Strategies",
+              "items": [
+                "Explore recurring or conditional entries and evaluate cumulative exposure. Specific scheduling and order behavior require confirmation.",
+                {
+                  "label": "Explore DCA Trading Bots",
+                  "href": "https://www.primeautomation.ai/use-cases/dca-bot"
+                }
+              ]
+            },
+            {
+              "heading": "Grid Strategies",
+              "items": [
+                "Research price-range rules and evaluate the effect of changing market conditions. Confirm simultaneous order support before deployment.",
+                {
+                  "label": "Explore Grid Trading Bots",
+                  "href": "https://www.primeautomation.ai/use-cases/grid-bot"
+                }
+              ]
+            },
+            {
+              "heading": "Futures Strategies",
+              "items": [
+                "Develop systematic logic for eligible futures contracts and explore supported TradeStation deployment.",
+                {
+                  "label": "Explore Futures Trading Bots",
+                  "href": "https://www.primeautomation.ai/use-cases/futures-bot"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "what-trading-bots-can-you-research",
+      "rail": "Use cases"
+    },
+    {
+      "heading": "Create Custom Strategies or Start With an Existing One",
+      "items": [
+        "Use the AI Builder to develop your own concept or browse strategies in the public library with historical and forward-test records. Review the individual strategy record before selecting a bot for deployment. Both paths bring eligible strategy activity into a common dashboard."
+      ],
+      "id": "create-custom-strategies-or-start-with-an-existing-one",
+      "rail": "Strategy library"
+    },
+    {
+      "heading": "Compare a Natural-Language Builder With Visual Strategy Tools",
+      "items": [
+        "Looking at other no-code bot builders? Cryptohopper offers a visual, indicator-based Strategy Designer. Prime Automation lets you express your strategy in natural language and research generated logic through Quant Studio or Autobuild.",
+        {
+          "label": "Compare Prime Automation vs Cryptohopper",
+          "href": "https://www.primeautomation.ai/compare/primeautomation-vs-cryptohopper"
+        }
+      ],
+      "id": "compare-a-natural-language-builder-with-visual-strategy-tools",
+      "rail": "Comparison"
+    },
+    {
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "question": "Do I need Python or Pine Script to build a trading bot?",
+          "items": [
+            "No. Prime Automation's AI Builder creates strategy logic from plain-language instructions without requiring you to write strategy code yourself."
+          ]
+        },
+        {
+          "question": "Is this a drag-and-drop bot builder?",
+          "items": [
+            "No. Prime Automation's current AI Builder is based on natural-language strategy descriptions."
+          ]
+        },
+        {
+          "question": "Can I build customized trading rules?",
+          "items": [
+            "Yes. Quant Studio is designed to translate specified rules into a strategy you can review. Exact conditions, data and order behavior must be supported."
+          ]
+        },
+        {
+          "question": "Can I test my bot before using real money?",
+          "items": [
+            "Prime Automation provides historical and walk-forward testing. Review results and their limitations before live deployment."
+          ]
+        },
+        {
+          "question": "What markets can I build bots for?",
+          "items": [
+            "Prime Automation advertises crypto deployment through BloFin and eligible stock and CME futures deployment through TradeStation."
+          ]
+        },
+        {
+          "question": "Can beginners use the no-code builder?",
+          "items": [
+            "Yes. The workflow lowers the technical barrier to strategy development, although understanding the generated logic and trading risks remains important."
+          ]
+        }
+      ],
+      "id": "faq",
+      "rail": "FAQs"
+    },
+    {
+      "heading": "Build the Bot. Leave the Coding to AI.",
+      "items": [
+        "Turn your trading idea into strategy rules you can inspect and test using Prime Automation.",
+        {
+          "label": "Start Building Your Trading Bot",
+          "href": "https://api.primeautomation.ai/integrations/chartprime/login"
+        }
+      ],
+      "id": "get-started"
+    }
+  ],
+  "disclaimer": "Trading involves risk, including possible loss of capital. Automated strategies can lose money. Historical and forward-tested results are not guarantees of future performance. Prime Automation is trading software, not personalized investment advice."
+}

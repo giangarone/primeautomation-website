@@ -1,0 +1,170 @@
+{
+  "canonical": "https://www.primeautomation.ai/use-cases/dca-bot",
+  "title": "DCA Trading Bot: Automate Strategy Rules & Backtest Strategies",
+  "description": "Turn DCA trading ideas into testable strategies with Prime Automation. Define rules, review historical results and deploy compatible bots without coding.",
+  "hero": {
+    "heading": "DCA Trading Bot Strategy Builder",
+    "tagline": "Build and test adaptive entry strategies.",
+    "intro": [
+      "Build a strategy that adds to a position when defined market conditions occur. With our AI Builder, you can turn a trading idea into rules, review historical results and evaluate compatible deployment options without writing the code yourself."
+    ],
+    "actions": [
+      {
+        "label": "Start Building Your Strategy",
+        "href": "https://api.primeautomation.ai/integrations/chartprime/login"
+      },
+      {
+        "label": "Explore AI Trading Bots",
+        "href": "https://www.primeautomation.ai/products/ai-trading-bot"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "What Is a DCA Trading Bot?",
+      "items": [
+        "A dollar-cost averaging (DCA) trading bot automates a series of purchases or position additions according to defined rules. Traditional DCA spreads purchases over time; trading bots may also add to a position when specified price conditions occur. At Prime Automation, our DCA-style Adaptive Entries strategies use conditional position additions. We support strategy research and testing, with live deployment subject to the selected strategy, eligible plan and supported account."
+      ],
+      "id": "overview",
+      "rail": "Overview"
+    },
+    {
+      "heading": "Turn Your DCA Idea Into a Defined Strategy",
+      "items": [
+        "Stop translating trading ideas into code yourself. Describe the intended behavior in plain language and use the AI Builder to create strategy logic you can examine before it goes live.",
+        {
+          "layout": "cards",
+          "topics": [
+            {
+              "heading": "Traditional Scheduled DCA",
+              "items": [
+                "Traditional DCA uses fixed amounts at recurring intervals. Our Adaptive Entries approach is different: it uses strategy-specific market conditions rather than promising calendar-based spot purchases."
+              ]
+            },
+            {
+              "heading": "Conditional Position Additions",
+              "items": [
+                "Explore Adaptive Entries strategies that use predefined position-addition rules. Review the intended allocation, entry ladder and potential exposure during sustained declines."
+              ]
+            },
+            {
+              "heading": "Position and Exit Rules",
+              "items": [
+                "Define the intended position limits, exit conditions and circumstances that stop new entries. Inspect how the generated logic represents those rules."
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Explore the No-Code Bot Builder",
+          "href": "https://www.primeautomation.ai/products/no-code-builder"
+        }
+      ],
+      "id": "turn-your-dca-idea-into-a-defined-strategy",
+      "rail": "Strategy rules"
+    },
+    {
+      "heading": "Build, Test and Refine Before Deployment",
+      "items": [
+        {
+          "layout": "steps",
+          "topics": [
+            {
+              "heading": "Describe Your Strategy",
+              "items": [
+                "Use Quant Studio when you have specific rules in mind, or Autobuild when you want to explore variations of a broader idea."
+              ]
+            },
+            {
+              "heading": "Review the Historical Record",
+              "items": [
+                "Examine trades, drawdown and historical behavior across market conditions. Walk-forward testing provides another view of how the rules behaved beyond their initial development period."
+              ]
+            },
+            {
+              "heading": "Deploy and Monitor",
+              "items": [
+                "Launch compatible strategies through supported connected accounts and track open trades, closed trades, balances and performance in one dashboard."
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "build-test-and-refine-before-deployment",
+      "rail": "Build and test"
+    },
+    {
+      "heading": "DCA vs. Grid Trading: Two Different Approaches",
+      "items": [
+        "DCA distributes entries across time or defined triggers. Grid trading responds to movement between price intervals. A DCA-style approach can increase exposure during a sustained decline, while a grid can accumulate positions if the market leaves its range. Prime Automation's strategy research workflow helps you examine each concept before choosing a compatible implementation.",
+        {
+          "label": "Explore Grid Trading Strategies",
+          "href": "https://www.primeautomation.ai/use-cases/grid-bot"
+        }
+      ],
+      "id": "dca-vs-grid-trading-two-different-approaches",
+      "rail": "DCA vs. grid"
+    },
+    {
+      "heading": "Go Beyond a Single Crypto Strategy",
+      "items": [
+        "Our documented connections include BloFin and Bitget for crypto, and TradeStation for eligible stocks and futures. Specific AI strategy execution depends on the chosen strategy and account. Explore futures strategy automation if you want to research contract-based markets rather than spot purchases.",
+        {
+          "label": "Explore Futures Trading Bots",
+          "href": "https://www.primeautomation.ai/use-cases/futures-bot"
+        }
+      ],
+      "id": "go-beyond-a-single-crypto-strategy",
+      "rail": "Supported markets"
+    },
+    {
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "question": "Can I build a DCA bot without coding?",
+          "items": [
+            "Prime Automation's AI Builder creates strategy logic from plain-language instructions. Exact DCA schedules, order types and position-addition behavior must be supported by the generated strategy and deployment venue."
+          ]
+        },
+        {
+          "question": "Does Prime Automation offer a dedicated DCA bot preset?",
+          "items": [
+            "Our Adaptive Entries strategy category uses DCA-style conditional scale-ins. Check the available strategy library and eligible deployment options. We do not present this as a scheduled recurring spot purchase feature."
+          ]
+        },
+        {
+          "question": "Is DCA the same as martingale trading?",
+          "items": [
+            "No. Traditional DCA does not require increasing allocation after a loss. Martingale-style methods increase exposure after losses and can amplify drawdowns."
+          ]
+        },
+        {
+          "question": "Can I backtest a DCA strategy?",
+          "items": [
+            "Prime Automation provides historical and walk-forward testing. Review whether the generated strategy and test accurately represent your intended schedule, fees and order behavior."
+          ]
+        },
+        {
+          "question": "Does dollar-cost averaging prevent losses?",
+          "items": [
+            "No. Spreading purchases does not protect against a sustained decline or guarantee a favorable average purchase price."
+          ]
+        }
+      ],
+      "id": "faq",
+      "rail": "FAQs"
+    },
+    {
+      "heading": "Put Your DCA Trading Idea to the Test",
+      "items": [
+        "Build a strategy around your own rules, review its test record and explore compatible automation with Prime Automation.",
+        {
+          "label": "Build Your Strategy",
+          "href": "https://api.primeautomation.ai/integrations/chartprime/login"
+        }
+      ],
+      "id": "get-started"
+    }
+  ],
+  "disclaimer": "Trading involves risk, including possible loss of capital. Automated strategies can lose money. Historical and forward-tested results are not guarantees of future performance. Prime Automation is trading software, not personalized investment advice."
+}

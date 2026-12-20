@@ -1,0 +1,149 @@
+{
+  "canonical": "https://www.primeautomation.ai/use-cases/grid-bot",
+  "title": "Grid Trading Bot: Build & Test Range Strategies | Prime Automation",
+  "description": "Develop grid trading strategies with Prime Automation's AI Builder. Define range-based rules, review backtests and explore compatible automation.",
+  "hero": {
+    "heading": "Grid Trading Bot Strategy Builder",
+    "tagline": "Give range-based trading a more structured workflow.",
+    "intro": [
+      "Transform a range-trading idea into a strategy you can test. Prime Automation combines AI-assisted rule generation, historical research and compatible automated deployment so you can spend less time programming and more time evaluating your strategy."
+    ],
+    "actions": [
+      {
+        "label": "Start Building Your Strategy",
+        "href": "https://api.primeautomation.ai/integrations/chartprime/login"
+      },
+      {
+        "label": "Explore No-Code Strategy Development",
+        "href": "https://www.primeautomation.ai/products/no-code-builder"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "What Is a Grid Trading Bot?",
+      "items": [
+        "A grid trading bot uses defined price intervals to manage buy and sell orders within a range. Conventional grids aim to respond to recurring movement between levels. Prime Automation helps traders research range-based trading logic using its AI Builder and testing tools. We do not currently present the AI Builder as a dedicated native grid bot. Check whether your intended order behavior is supported before deploying a range-based strategy."
+      ],
+      "id": "overview",
+      "rail": "Overview"
+    },
+    {
+      "heading": "Bring Your Range-Based Rules Into One Strategy",
+      "items": [
+        {
+          "layout": "cards",
+          "topics": [
+            {
+              "heading": "Define the Price Range",
+              "items": [
+                "Describe the boundaries and market conditions your strategy should evaluate. Make out-of-range behavior part of the strategy rather than assuming price will remain between the levels."
+              ]
+            },
+            {
+              "heading": "Research Grid Spacing and Order Behavior",
+              "items": [
+                "Compare the intended spacing between price levels and the impact on trading frequency and transaction costs. Confirm the required order handling before seeking live deployment."
+              ]
+            },
+            {
+              "heading": "Examine Exposure Beyond the Grid",
+              "items": [
+                "Review how the strategy responds when price trends outside the range, when entries accumulate or when execution differs from the historical model."
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Discover AI Trading Bot Features",
+          "href": "https://www.primeautomation.ai/products/ai-trading-bot"
+        }
+      ],
+      "id": "bring-your-range-based-rules-into-one-strategy",
+      "rail": "Range rules"
+    },
+    {
+      "heading": "From a Range Concept to a Testable Trading Bot",
+      "items": [
+        "Use Quant Studio to express a specific rule set, or explore alternative configurations with Autobuild. Inspect generated logic, individual trades and historical drawdowns, then assess walk-forward results before considering compatible live deployment.",
+        "The dashboard brings strategy activity and performance into one place, so you can review what a deployed strategy is doing rather than relying only on its backtest."
+      ],
+      "id": "from-a-range-concept-to-a-testable-trading-bot",
+      "rail": "Build and test"
+    },
+    {
+      "heading": "Grid Trading vs. Dollar-Cost Averaging",
+      "items": [
+        "Grid trading organizes orders around repeated price intervals. DCA organizes purchases around time or defined position-addition triggers. Both can accumulate exposure during declining markets; neither guarantees returns.",
+        "If your idea centers on recurring purchases instead of price ranges, explore how Prime Automation supports research into DCA-style strategies.",
+        {
+          "label": "Explore DCA Trading Bots",
+          "href": "https://www.primeautomation.ai/use-cases/dca-bot"
+        }
+      ],
+      "id": "grid-trading-vs-dollar-cost-averaging",
+      "rail": "Grid vs. DCA"
+    },
+    {
+      "heading": "Research Crypto or Contract-Based Strategies",
+      "items": [
+        "Range concepts can behave differently in spot and derivatives markets. Prime Automation advertises BloFin for crypto and TradeStation for eligible stocks and CME futures. Futures add margin, contract and execution considerations that should be reflected in strategy research.",
+        {
+          "label": "Explore Futures Trading Bots",
+          "href": "https://www.primeautomation.ai/use-cases/futures-bot"
+        }
+      ],
+      "id": "research-crypto-or-contract-based-strategies",
+      "rail": "Markets and contracts"
+    },
+    {
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "question": "Does Prime Automation offer a dedicated grid trading bot?",
+          "items": [
+            "We offer AI-assisted range-strategy research and testing. Legacy grid templates exist, but dedicated grid bot availability for new customers is not confirmed. Check the available strategy library and execution capabilities before deployment."
+          ]
+        },
+        {
+          "question": "Can I backtest a grid trading strategy?",
+          "items": [
+            "The AI Builder supports backtesting and walk-forward testing. Check that its historical model captures the desired order spacing, fills and fees."
+          ]
+        },
+        {
+          "question": "Do grid bots work in trending markets?",
+          "items": [
+            "They are typically designed around range behavior. A sustained breakout can leave a grid holding losing positions or unable to participate as intended."
+          ]
+        },
+        {
+          "question": "Are grid trading bots profitable?",
+          "items": [
+            "Not necessarily. Trading costs, liquidity, range breaks and execution affect results. No grid or backtest guarantees returns."
+          ]
+        },
+        {
+          "question": "Which exchanges can I use?",
+          "items": [
+            "Our documented connections include BloFin, Bitget and TradeStation. Verify the exact venue, strategy, instrument and account support before deployment."
+          ]
+        }
+      ],
+      "id": "faq",
+      "rail": "FAQs"
+    },
+    {
+      "heading": "Test the Range. Refine the Rules.",
+      "items": [
+        "Use Prime Automation to turn your grid trading concept into defined strategy logic and review its historical behavior.",
+        {
+          "label": "Build Your Strategy",
+          "href": "https://api.primeautomation.ai/integrations/chartprime/login"
+        }
+      ],
+      "id": "get-started"
+    }
+  ],
+  "disclaimer": "Trading involves risk, including possible loss of capital. Automated strategies can lose money. Historical and forward-tested results are not guarantees of future performance. Prime Automation is trading software, not personalized investment advice."
+}

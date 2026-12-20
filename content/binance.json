@@ -1,0 +1,161 @@
+{
+  "canonical": "https://www.primeautomation.ai/exchanges/binance",
+  "title": "Binance Trading Bots & Alternatives | Prime Automation",
+  "description": "Explore AI-assisted crypto trading strategy development with Prime Automation and check Binance connection availability before live deployment.",
+  "hero": {
+    "heading": "Binance Trading Bot Strategy Development",
+    "tagline": "Build the strategy first. Connect with confidence.",
+    "intro": [
+      "Want to automate a crypto trading idea? Prime Automation helps you create trading logic from plain language, examine performance through backtesting and deploy compatible strategies through supported venues.",
+      "Direct Binance live execution is not currently supported. Explore the strategy development tools while checking whether your specific exchange account is supported."
+    ],
+    "actions": [
+      {
+        "label": "Explore AI Strategy Building",
+        "href": "https://www.primeautomation.ai/products/ai-trading-bot"
+      },
+      {
+        "label": "Check Supported Connections",
+        "href": "https://docs.primeautomation.ai/"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Does Prime Automation Connect to Binance?",
+      "items": [
+        "Prime Automation currently advertises live crypto deployment on BloFin and stocks and CME futures on TradeStation. Direct Binance and Binance.US account execution is not currently supported. A supported exchange account, market and order type are required for live trading."
+      ],
+      "id": "overview",
+      "rail": "Overview"
+    },
+    {
+      "heading": "Build More Than a Preconfigured Crypto Bot",
+      "items": [
+        "Translate the trading strategy you have in mind into rules you can review. Prime Automation's AI Builder lets you build custom strategies, explore variations and evaluate historical and walk-forward results without writing the code yourself.",
+        {
+          "layout": "cards",
+          "topics": [
+            {
+              "heading": "Create Your Own Rules",
+              "items": [
+                "Use Quant Studio to describe a specific strategy or Autobuild to research variations of a broader idea."
+              ]
+            },
+            {
+              "heading": "Test the Trading Logic",
+              "items": [
+                "View historical results and individual trades to see how the rules behaved under different conditions."
+              ]
+            },
+            {
+              "heading": "Deploy on a Compatible Venue",
+              "items": [
+                "Connect an eligible account, review supported markets and monitor deployed strategy activity from the dashboard."
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Explore the No-Code Bot Builder",
+          "href": "https://www.primeautomation.ai/products/no-code-builder"
+        }
+      ],
+      "id": "build-more-than-a-preconfigured-crypto-bot",
+      "rail": "Strategy building"
+    },
+    {
+      "heading": "Explore Automated Crypto Strategy Types",
+      "items": [
+        {
+          "layout": "cards",
+          "topics": [
+            {
+              "heading": "DCA Trading",
+              "items": [
+                "Research scheduled or conditional position-addition rules and review cumulative exposure.",
+                {
+                  "label": "Explore DCA Trading Bots",
+                  "href": "https://www.primeautomation.ai/use-cases/dca-bot"
+                }
+              ]
+            },
+            {
+              "heading": "Grid Trading",
+              "items": [
+                "Evaluate a range-based concept and the effect of price moving beyond its boundaries.",
+                {
+                  "label": "Explore Grid Trading Bots",
+                  "href": "https://www.primeautomation.ai/use-cases/grid-bot"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "explore-automated-crypto-strategy-types",
+      "rail": "Crypto strategies"
+    },
+    {
+      "heading": "Spot and Futures Require Different Connections",
+      "items": [
+        "Spot markets involve buying and selling assets; futures and perpetuals create contract exposure that can involve margin, funding and liquidation. Exchange availability, supported markets and order types vary by region and account. Never assume that a strategy built for one venue will behave identically on another.",
+        {
+          "label": "Explore Futures Trading Automation",
+          "href": "https://www.primeautomation.ai/use-cases/futures-bot"
+        }
+      ],
+      "id": "spot-and-futures-require-different-connections",
+      "rail": "Spot and futures"
+    },
+    {
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "question": "Can I connect a Binance account to Prime Automation?",
+          "items": [
+            "No. Direct Binance account execution is not currently supported. Do not submit Binance credentials to Prime Automation."
+          ]
+        },
+        {
+          "question": "Does Binance.US have the same integration requirements?",
+          "items": [
+            "No. Binance and Binance.US are separate services with different account environments, regional restrictions and product availability."
+          ]
+        },
+        {
+          "question": "Can I build a crypto strategy without an exchange connection?",
+          "items": [
+            "Prime Automation supports AI-assisted strategy creation and historical research. Availability depends on the selected strategy and data; deployment requires an eligible connected account."
+          ]
+        },
+        {
+          "question": "Which crypto exchange does Prime Automation advertise?",
+          "items": [
+            "Our documentation lists BloFin and Bitget for crypto, and TradeStation for stocks and futures. Check the product for strategy-specific account eligibility."
+          ]
+        },
+        {
+          "question": "Do automated strategies guarantee profits?",
+          "items": [
+            "No. Market behavior, fees, liquidity and execution can result in losses."
+          ]
+        }
+      ],
+      "id": "faq",
+      "rail": "FAQs"
+    },
+    {
+      "heading": "Start With a Strategy You Can Review",
+      "items": [
+        "Explore Prime Automation's AI Builder and testing capabilities.",
+        {
+          "label": "Get Started With Prime Automation",
+          "href": "https://api.primeautomation.ai/integrations/chartprime/login"
+        }
+      ],
+      "id": "get-started"
+    }
+  ],
+  "disclaimer": "Trading involves risk, including possible loss of capital. Automated strategies can lose money. Historical and forward-tested results are not guarantees of future performance. Prime Automation is trading software, not personalized investment advice."
+}
