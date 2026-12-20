@@ -1,7 +1,9 @@
 import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
+import { renderSiteFooter, renderSiteHeader } from './site-chrome.mjs';
 
 const root = new URL('../', import.meta.url);
 const content = new URL('content/', root);
+const assetPath = '../../assets';
 const files = (await readdir(content)).filter(file => file.endsWith('.json')).sort();
 const pages = await Promise.all(files.map(async file =>
   JSON.parse(await readFile(new URL(file, content), 'utf8'))
@@ -117,15 +119,17 @@ function renderPage(page) {
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="${html(title)}">
   <meta name="twitter:description" content="${html(description)}">
-  <link rel="preload" href="../../assets/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../assets/aeo.css">
-  <script src="../../assets/contents.js" defer></script>
+  <link rel="preload" href="${assetPath}/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="${assetPath}/aeo.css">
+  <link rel="stylesheet" href="${assetPath}/site-chrome.css">
+  <script src="${assetPath}/contents.js" defer></script>
   <script type="application/ld+json">
 ${schema}
   </script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
+  ${renderSiteHeader(assetPath)}
   <main id="main-content" tabindex="-1">
     <header class="hero">
       <div class="shell">
@@ -155,6 +159,7 @@ ${schema}
       </article>
     </div>
   </main>
+  ${renderSiteFooter()}
 </body>
 </html>
 `;
