@@ -319,32 +319,6 @@ a {
   margin-top: auto;
 }
 
-.page-directory {
-  padding-block: clamp(52px, 8vw, 108px);
-}
-
-.directory-grid {
-  max-width: 54rem;
-  margin-top: 2rem;
-}
-
-.directory-grid h2 {
-  font-size: 1.15rem;
-  letter-spacing: -.02em;
-}
-
-.directory-grid ul {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.directory-grid a {
-  display: block;
-  padding-block: .54rem;
-  font-size: .94rem;
-}
-
 .steps {
   margin-bottom: 0;
   padding-left: 1.7rem;
