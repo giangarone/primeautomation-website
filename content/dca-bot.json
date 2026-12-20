@@ -11,7 +11,7 @@
     "actions": [
       {
         "label": "Start Building Your Strategy",
-        "href": "https://api.primeautomation.ai/integrations/chartprime/login"
+        "href": "https://www.primeautomation.ai/pricing"
       },
       {
         "label": "Explore AI Trading Bots",
@@ -160,7 +160,7 @@
         "Build a strategy around your own rules, review its test record and explore compatible automation with Prime Automation.",
         {
           "label": "Build Your Strategy",
-          "href": "https://api.primeautomation.ai/integrations/chartprime/login"
+          "href": "https://www.primeautomation.ai/pricing"
         }
       ],
       "id": "get-started"

@@ -12,7 +12,7 @@
     "actions": [
       {
         "label": "Explore AI Trading Bots",
-        "href": "https://www.primeautomation.ai/products/ai-trading-bot"
+        "href": "https://www.primeautomation.ai/pricing"
       },
       {
         "label": "Check Supported Connections",
@@ -150,7 +150,7 @@
         "Use Prime Automation to define your rules and inspect the historical record before considering live execution.",
         {
           "label": "Get Started With Prime Automation",
-          "href": "https://api.primeautomation.ai/integrations/chartprime/login"
+          "href": "https://www.primeautomation.ai/pricing"
         }
       ],
       "id": "get-started"

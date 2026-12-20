@@ -11,7 +11,7 @@
     "actions": [
       {
         "label": "Get Started",
-        "href": "https://api.primeautomation.ai/integrations/chartprime/login"
+        "href": "https://www.primeautomation.ai/pricing"
       },
       {
         "label": "Compare Features",
@@ -232,7 +232,7 @@
         "Build with natural language, examine the testing record and deploy compatible strategies through Prime Automation.",
         {
           "label": "Get Started",
-          "href": "https://api.primeautomation.ai/integrations/chartprime/login"
+          "href": "https://www.primeautomation.ai/pricing"
         }
       ],
       "id": "get-started"
