@@ -9,21 +9,51 @@
 }
 
 .site-header-inner {
-  display: flex;
+  display: grid;
+  grid-template-areas: "logo nav account";
+  grid-template-columns: 1fr auto 1fr;
   align-items: center;
-  justify-content: space-between;
-  gap: .75rem;
+  gap: .75rem 1.25rem;
   padding-block: .85rem;
 }
 
 .site-logo {
+  grid-area: logo;
+  justify-self: start;
   display: block;
   width: clamp(7.5rem, 40vw, 12rem);
   min-width: 0;
   height: auto;
 }
 
+.site-nav {
+  grid-area: nav;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: .2rem clamp(.85rem, 2vw, 1.35rem);
+}
+
+.site-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  color: var(--muted, #b3b3b3);
+  font-size: .84rem;
+  font-weight: 500;
+  line-height: 1.35;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.site-nav a:hover {
+  color: var(--ink, #f7f7f7);
+}
+
 .site-account {
+  grid-area: account;
+  justify-self: end;
   display: flex;
   flex: none;
   align-items: center;
@@ -40,7 +70,7 @@
   border-radius: 100px;
   color: var(--subtle, #d9d9d9);
   font-size: .84rem;
-  font-weight: 600;
+  font-weight: 500;
   line-height: 1.35;
   text-decoration: none;
   white-space: nowrap;
@@ -52,7 +82,7 @@
 
 .site-account-button--primary {
   padding: .37rem clamp(.75rem, 2.6vw, 1.2rem);
-  border: 1px solid transparent;
+  border: 1.5px solid transparent;
   background:
     linear-gradient(var(--background, #080808), var(--background, #080808)) padding-box,
     linear-gradient(90deg, #f58546, #fa4749, #f95fe0, #5977e0) border-box;
@@ -108,9 +138,24 @@
   text-decoration: underline;
 }
 
-:is(.site-account, .site-footer-links) a:focus-visible {
+:is(.site-account, .site-nav, .site-footer-links) a:focus-visible {
   outline: 2px solid var(--ink, #f7f7f7);
   outline-offset: 4px;
+}
+
+@media (max-width: 800px) {
+  .site-header-inner {
+    grid-template-areas:
+      "logo account"
+      "nav nav";
+    grid-template-columns: 1fr auto;
+    gap: .55rem .75rem;
+  }
+
+  .site-nav {
+    justify-content: flex-start;
+    gap: .1rem 1rem;
+  }
 }
 
 @media (max-width: 520px) {

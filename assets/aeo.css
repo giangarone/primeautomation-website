@@ -253,6 +253,7 @@ a {
 
 .button {
   min-height: 46px;
+  font-weight: 600;
 }
 
 .button--primary {
@@ -262,7 +263,6 @@ a {
   border-radius: 100px;
   background: var(--ink);
   color: var(--background);
-  font-weight: 600;
 }
 
 .button--primary:hover {
