@@ -11,7 +11,7 @@
     "actions": [
       {
         "label": "Start Building Your Strategy",
-        "href": "https://www.primeautomation.ai/pricing"
+        "href": "https://api.primeautomation.ai/integrations/chartprime/login"
       },
       {
         "label": "Explore No-Code Strategy Development",
@@ -139,7 +139,7 @@
         "Use Prime Automation to turn your grid trading concept into defined strategy logic and review its historical behavior.",
         {
           "label": "Build Your Strategy",
-          "href": "https://www.primeautomation.ai/pricing"
+          "href": "https://api.primeautomation.ai/integrations/chartprime/login"
         }
       ],
       "id": "get-started"

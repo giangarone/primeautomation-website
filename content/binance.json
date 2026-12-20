@@ -12,7 +12,7 @@
     "actions": [
       {
         "label": "Explore AI Strategy Building",
-        "href": "https://www.primeautomation.ai/pricing"
+        "href": "https://www.primeautomation.ai/products/ai-trading-bot"
       },
       {
         "label": "Check Supported Connections",
@@ -151,7 +151,7 @@
         "Explore Prime Automation's AI Builder and testing capabilities.",
         {
           "label": "Get Started With Prime Automation",
-          "href": "https://www.primeautomation.ai/pricing"
+          "href": "https://api.primeautomation.ai/integrations/chartprime/login"
         }
       ],
       "id": "get-started"

@@ -11,7 +11,7 @@
     "actions": [
       {
         "label": "Build a Trading Bot",
-        "href": "https://www.primeautomation.ai/pricing"
+        "href": "https://api.primeautomation.ai/integrations/chartprime/login"
       },
       {
         "label": "Explore AI Bot Features",
@@ -193,7 +193,7 @@
         "Turn your trading idea into strategy rules you can inspect and test using Prime Automation.",
         {
           "label": "Start Building Your Trading Bot",
-          "href": "https://www.primeautomation.ai/pricing"
+          "href": "https://api.primeautomation.ai/integrations/chartprime/login"
         }
       ],
       "id": "get-started"

@@ -11,7 +11,7 @@
     "actions": [
       {
         "label": "Start Building With AI",
-        "href": "https://www.primeautomation.ai/pricing"
+        "href": "https://api.primeautomation.ai/integrations/chartprime/login"
       },
       {
         "label": "Explore No-Code Building",
@@ -233,7 +233,7 @@
         "Describe a strategy, explore variations, review the test record and build an automated workflow with Prime Automation.",
         {
           "label": "Get Started With Prime Automation",
-          "href": "https://www.primeautomation.ai/pricing"
+          "href": "https://api.primeautomation.ai/integrations/chartprime/login"
         }
       ],
       "id": "get-started"

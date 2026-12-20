@@ -11,7 +11,7 @@
     "actions": [
       {
         "label": "Get Started",
-        "href": "https://www.primeautomation.ai/pricing"
+        "href": "https://api.primeautomation.ai/integrations/chartprime/login"
       },
       {
         "label": "Compare Features",
@@ -232,7 +232,7 @@
         "Create custom trading logic, examine historical and walk-forward performance, and explore compatible crypto, stock and futures deployment with Prime Automation.",
         {
           "label": "Get Started",
-          "href": "https://www.primeautomation.ai/pricing"
+          "href": "https://api.primeautomation.ai/integrations/chartprime/login"
         }
       ],
       "id": "get-started"
