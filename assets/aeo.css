@@ -116,22 +116,100 @@ a {
   background: var(--hero-background);
 }
 
-.hero::before {
+.hero-orbs {
   position: absolute;
   z-index: -1;
   inset-block-end: -1rem;
   inset-inline: 0;
+  max-inline-size: 1440px;
+  margin-inline: auto;
   block-size: clamp(12rem, 22vw, 20rem);
-  background:
-    radial-gradient(ellipse 31% 72% at 83% 109%, #f58546, transparent),
-    radial-gradient(ellipse 30% 77% at 62% 116%, #fa4749, transparent),
-    radial-gradient(ellipse 29% 79% at 39% 108%, #f95fe0, transparent),
-    radial-gradient(ellipse 34% 76% at 13% 112%, #5977e0, transparent);
-  filter: blur(clamp(17px, 2.4vw, 36px));
   mask-image: linear-gradient(to right, transparent, #000 12% 88%, transparent);
   opacity: .68;
   pointer-events: none;
-  content: "";
+}
+
+.hero-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(clamp(17px, 2.4vw, 36px));
+  animation: hero-orb-breathe var(--orb-duration) ease-in-out var(--orb-delay) infinite alternate;
+  will-change: transform, opacity;
+}
+
+.hero-orb--orange {
+  top: 37%;
+  left: 52%;
+  width: 62%;
+  height: 144%;
+  background: radial-gradient(closest-side, #f58546, transparent);
+  --orb-duration: 8s;
+  --orb-delay: -2s;
+  --orb-scale-from: .86;
+  --orb-scale-to: 1.18;
+  --orb-drift-x: -7%;
+  --orb-drift-y: -12%;
+}
+
+.hero-orb--red {
+  top: 39%;
+  left: 32%;
+  width: 60%;
+  height: 154%;
+  background: radial-gradient(closest-side, #fa4749, transparent);
+  --orb-duration: 6.5s;
+  --orb-delay: -4.5s;
+  --orb-scale-from: .82;
+  --orb-scale-to: 1.2;
+  --orb-drift-x: -5%;
+  --orb-drift-y: -8%;
+}
+
+.hero-orb--pink {
+  top: 29%;
+  left: 10%;
+  width: 58%;
+  height: 158%;
+  background: radial-gradient(closest-side, #f95fe0, transparent);
+  --orb-duration: 9.5s;
+  --orb-delay: -7s;
+  --orb-scale-from: .85;
+  --orb-scale-to: 1.16;
+  --orb-drift-x: 6%;
+  --orb-drift-y: -14%;
+}
+
+.hero-orb--blue {
+  top: 36%;
+  left: -21%;
+  width: 68%;
+  height: 152%;
+  background: radial-gradient(closest-side, #5977e0, transparent);
+  --orb-duration: 7.5s;
+  --orb-delay: -5.5s;
+  --orb-scale-from: .88;
+  --orb-scale-to: 1.18;
+  --orb-drift-x: 7%;
+  --orb-drift-y: -10%;
+}
+
+@keyframes hero-orb-breathe {
+  from {
+    opacity: .58;
+    transform: translate3d(0, 0, 0) scale(var(--orb-scale-from));
+  }
+
+  to {
+    opacity: 1;
+    transform: translate3d(var(--orb-drift-x), var(--orb-drift-y), 0) scale(var(--orb-scale-to));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-orb {
+    animation: none;
+    will-change: auto;
+  }
 }
 
 .tagline {

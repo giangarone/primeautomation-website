@@ -136,6 +136,12 @@ ${schema}
   ${renderSiteHeader(assetPath)}
   <main id="main-content" tabindex="-1">
     <header class="hero">
+      <div class="hero-orbs" aria-hidden="true">
+        <span class="hero-orb hero-orb--orange"></span>
+        <span class="hero-orb hero-orb--red"></span>
+        <span class="hero-orb hero-orb--pink"></span>
+        <span class="hero-orb hero-orb--blue"></span>
+      </div>
       <div class="shell">
         <div class="hero-copy">
           <h1>${html(hero.heading)}</h1>
