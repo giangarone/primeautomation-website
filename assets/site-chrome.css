@@ -26,7 +26,8 @@
 .site-account {
   display: flex;
   flex: none;
-  gap: clamp(.375rem, 1.2vw, .7rem);
+  align-items: center;
+  gap: clamp(.85rem, 2.2vw, 1.35rem);
 }
 
 .site-account-button {
@@ -35,10 +36,9 @@
   align-items: center;
   justify-content: center;
   min-height: 36px;
-  padding: .37rem clamp(.6rem, 2.25vw, 1.05rem);
-  border: 1px solid var(--line, #2e2e2e);
+  padding: .37rem .2rem;
   border-radius: 100px;
-  color: var(--ink, #f7f7f7);
+  color: var(--subtle, #d9d9d9);
   font-size: .84rem;
   font-weight: 600;
   line-height: 1.35;
@@ -47,17 +47,22 @@
 }
 
 .site-account-button:hover {
-  background: var(--panel-raised, #151515);
+  color: var(--ink, #f7f7f7);
 }
 
 .site-account-button--primary {
-  border-color: transparent;
-  background: var(--ink, #f7f7f7);
-  color: var(--background, #080808);
+  padding: .37rem clamp(.75rem, 2.6vw, 1.2rem);
+  border: 1px solid transparent;
+  background:
+    linear-gradient(var(--background, #080808), var(--background, #080808)) padding-box,
+    linear-gradient(90deg, #f58546, #fa4749, #f95fe0, #5977e0) border-box;
+  color: var(--ink, #f7f7f7);
 }
 
 .site-account-button--primary:hover {
-  background: #e5e5e5;
+  background:
+    linear-gradient(var(--panel-raised, #151515), var(--panel-raised, #151515)) padding-box,
+    linear-gradient(90deg, #f58546, #fa4749, #f95fe0, #5977e0) border-box;
 }
 
 .site-footer {
