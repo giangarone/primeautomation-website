@@ -111,6 +111,9 @@ function renderPage(page) {
   <title>${html(title)}</title>
   <meta name="description" content="${html(description)}">
   <link rel="canonical" href="${html(canonical)}">
+  <link rel="icon" href="../../favicon.ico" sizes="48x48" type="image/x-icon">
+  <link rel="icon" href="../../favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="../../favicon.png">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Prime Automation">
   <meta property="og:title" content="${html(title)}">

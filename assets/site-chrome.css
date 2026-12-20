@@ -18,7 +18,7 @@
 
 .site-logo {
   display: block;
-  width: clamp(6.75rem, 38vw, 10.8125rem);
+  width: clamp(7.5rem, 40vw, 12rem);
   min-width: 0;
   height: auto;
 }
@@ -34,13 +34,13 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 44px;
-  padding: .55rem clamp(.6rem, 2.25vw, 1.05rem);
+  min-height: 36px;
+  padding: .37rem clamp(.6rem, 2.25vw, 1.05rem);
   border: 1px solid var(--line, #2e2e2e);
   border-radius: 100px;
   color: var(--ink, #f7f7f7);
   font-size: .84rem;
-  font-weight: 700;
+  font-weight: 600;
   line-height: 1.35;
   text-decoration: none;
   white-space: nowrap;
@@ -76,7 +76,7 @@
   margin: 0 0 .65rem;
   color: var(--ink, #f7f7f7);
   font-size: .9rem;
-  font-weight: 730;
+  font-weight: 600;
   letter-spacing: 0;
   line-height: 1.4;
 }

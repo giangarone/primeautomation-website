@@ -184,6 +184,7 @@ a {
   border-radius: 100px;
   background: var(--ink);
   color: var(--background);
+  font-weight: 600;
 }
 
 .button--primary:hover {
