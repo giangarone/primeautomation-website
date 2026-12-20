@@ -166,52 +166,6 @@ ${schema}
 `;
 }
 
-function renderDirectory() {
-  const groups = [
-    ['products', 'Products'],
-    ['use-cases', 'Trading strategies'],
-    ['exchanges', 'Exchanges'],
-    ['compare', 'Comparisons'],
-  ];
-  const listings = groups.map(([group, heading]) => {
-    const links = pages.filter(page => paths.get(page.canonical).startsWith(`/${group}/`))
-      .map(({ canonical, hero }) => `<li><a href=".${paths.get(canonical)}/">${html(hero.heading)}</a></li>`);
-    return `<section class="topic" aria-labelledby="${group}-title">
-        <h2 id="${group}-title">${heading}</h2>
-        <ul>
-          ${links.join('\n          ')}
-        </ul>
-      </section>`;
-  });
-
-  return `<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080808">
-  <title>Prime Automation Guides</title>
-  <link rel="canonical" href="${pagesBase.href}">
-  <link rel="stylesheet" href="./assets/aeo.css">
-  <link rel="stylesheet" href="./assets/site-chrome.css">
-</head>
-<body>
-  <a class="skip-link" href="#main-content">Skip to content</a>
-  ${renderSiteHeader('./assets')}
-  <main id="main-content" tabindex="-1">
-    <header class="hero">
-      <div class="shell"><h1>Prime Automation Guides</h1></div>
-    </header>
-    <nav class="shell section topic-grid" aria-label="Guides">
-      ${listings.join('\n      ')}
-    </nav>
-  </main>
-  ${renderSiteFooter()}
-</body>
-</html>
-`;
-}
-
 for (const page of pages) {
   const path = paths.get(page.canonical);
   if (!/^\/[a-z0-9-]+\/[a-z0-9-]+$/.test(path)) {
@@ -222,5 +176,4 @@ for (const page of pages) {
   await mkdir(dir, { recursive: true });
   await writeFile(new URL('index.html', dir), renderPage(page, canonical));
 }
-await writeFile(new URL('index.html', root), renderDirectory());
 console.log(`Built ${pages.length} Prime Automation pages.`);
