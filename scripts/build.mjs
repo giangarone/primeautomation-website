@@ -18,7 +18,7 @@ const html = value => value.replace(/[&<>"']/g, char => ({
 })[char]);
 
 const chevronDownIcon = '<svg viewBox="0 0 16 16" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.25 8 10.25 12 6.25"/></svg>';
-const externalLinkIcon = '<svg viewBox="0 0 16 16" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 2.5h4v4"/><path d="M13.5 2.5 7.5 8.5"/><path d="M12.5 9v3a1.5 1.5 0 0 1-1.5 1.5H4A1.5 1.5 0 0 1 2.5 12V5A1.5 1.5 0 0 1 4 3.5h3"/></svg>';
+const arrowUpRightIcon = '<svg viewBox="0 0 16 16" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 11.5 11.5 4.5"/><path d="M5.5 4.5h6v6"/></svg>';
 
 function link({ label, href }, style = 'text-link', icon = '→') {
   const localPath = paths.get(href);
@@ -157,7 +157,7 @@ ${schema}
           <div class="hero-actions">
             ${hero.actions.map((action, i) => {
               if (i === 0) return link(action, 'button button--primary');
-              const icon = action.href.startsWith('#') ? chevronDownIcon : externalLinkIcon;
+              const icon = action.href.startsWith('#') ? chevronDownIcon : arrowUpRightIcon;
               return link(action, 'button button--secondary', icon);
             }).join('\n            ')}
           </div>
