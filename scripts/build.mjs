@@ -3,7 +3,7 @@ import { renderSiteFooter, renderSiteHeader } from './site-chrome.mjs';
 
 const root = new URL('../', import.meta.url);
 const content = new URL('content/', root);
-const pagesBase = new URL('https://giangarone.github.io/primeautomation-website/');
+
 const assetPath = '../../assets';
 const files = (await readdir(content)).filter(file => file.endsWith('.json')).sort();
 const pages = await Promise.all(files.map(async file =>
@@ -187,8 +187,7 @@ for (const page of pages) {
     throw new Error(`Unsupported page path: ${path}`);
   }
   const dir = new URL(`.${path}/`, root);
-  const canonical = new URL(`.${path}/`, pagesBase).href;
   await mkdir(dir, { recursive: true });
-  await writeFile(new URL('index.html', dir), renderPage(page, canonical));
+  await writeFile(new URL('index.html', dir), renderPage(page, page.canonical));
 }
 console.log(`Built ${pages.length} Prime Automation pages.`);
