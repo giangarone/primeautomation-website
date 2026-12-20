@@ -129,10 +129,17 @@ a {
   inset-inline: 0;
   max-inline-size: 1440px;
   margin-inline: auto;
-  block-size: clamp(12rem, 22vw, 20rem);
+  block-size: calc(clamp(12rem, 22vw, 20rem) + 10rem);
   mask-image: linear-gradient(to right, transparent, #000 12% 88%, transparent);
   opacity: .85;
   pointer-events: none;
+}
+
+.hero-orbs-band {
+  position: absolute;
+  inset-block-end: 0;
+  inset-inline: 0;
+  block-size: clamp(12rem, 22vw, 20rem);
 }
 
 .hero-orb {
