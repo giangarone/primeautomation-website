@@ -3,6 +3,7 @@ import { renderSiteFooter, renderSiteHeader } from './site-chrome.mjs';
 
 const root = new URL('../', import.meta.url);
 const content = new URL('content/', root);
+const pagesBase = new URL('https://giangarone.github.io/primeautomation-website/');
 const assetPath = '../../assets';
 const files = (await readdir(content)).filter(file => file.endsWith('.json')).sort();
 const pages = await Promise.all(files.map(async file =>
@@ -83,8 +84,8 @@ function renderSection({ id, heading, items }, disclaimer) {
       </section>`;
 }
 
-function renderPage(page) {
-  const { hero, title, description, canonical, sections, disclaimer } = page;
+function renderPage(page, canonical) {
+  const { hero, title, description, sections, disclaimer } = page;
   const faq = sections.find(section => section.id === 'faq');
   const structuredData = {
     '@context': 'https://schema.org',
@@ -165,13 +166,61 @@ ${schema}
 `;
 }
 
+function renderDirectory() {
+  const groups = [
+    ['products', 'Products'],
+    ['use-cases', 'Trading strategies'],
+    ['exchanges', 'Exchanges'],
+    ['compare', 'Comparisons'],
+  ];
+  const listings = groups.map(([group, heading]) => {
+    const links = pages.filter(page => paths.get(page.canonical).startsWith(`/${group}/`))
+      .map(({ canonical, hero }) => `<li><a href=".${paths.get(canonical)}/">${html(hero.heading)}</a></li>`);
+    return `<section class="topic" aria-labelledby="${group}-title">
+        <h2 id="${group}-title">${heading}</h2>
+        <ul>
+          ${links.join('\n          ')}
+        </ul>
+      </section>`;
+  });
+
+  return `<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <title>Prime Automation Guides</title>
+  <link rel="canonical" href="${pagesBase.href}">
+  <link rel="stylesheet" href="./assets/aeo.css">
+  <link rel="stylesheet" href="./assets/site-chrome.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  ${renderSiteHeader('./assets')}
+  <main id="main-content" tabindex="-1">
+    <header class="hero">
+      <div class="shell"><h1>Prime Automation Guides</h1></div>
+    </header>
+    <nav class="shell section topic-grid" aria-label="Guides">
+      ${listings.join('\n      ')}
+    </nav>
+  </main>
+  ${renderSiteFooter()}
+</body>
+</html>
+`;
+}
+
 for (const page of pages) {
   const path = paths.get(page.canonical);
   if (!/^\/[a-z0-9-]+\/[a-z0-9-]+$/.test(path)) {
     throw new Error(`Unsupported page path: ${path}`);
   }
   const dir = new URL(`.${path}/`, root);
+  const canonical = new URL(`.${path}/`, pagesBase).href;
   await mkdir(dir, { recursive: true });
-  await writeFile(new URL('index.html', dir), renderPage(page));
+  await writeFile(new URL('index.html', dir), renderPage(page, canonical));
 }
+await writeFile(new URL('index.html', root), renderDirectory());
 console.log(`Built ${pages.length} Prime Automation pages.`);
