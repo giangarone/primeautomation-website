@@ -73,7 +73,7 @@ function renderItems(items, sectionId) {
   }).join('\n        ');
 }
 
-function renderSection({ id, heading, items, rail }, disclaimer) {
+function renderSection({ id, heading, items }, disclaimer) {
   if (id === 'get-started') {
     const action = items.at(-1);
     return `<section class="section section--${id}" id="${id}" aria-labelledby="${id}-title">
@@ -88,7 +88,6 @@ function renderSection({ id, heading, items, rail }, disclaimer) {
       </section>`;
   }
 
-  const eyebrow = rail && id !== 'faq' ? `<p class="section-eyebrow">${html(rail)}</p>` : '';
   let body;
   if (id === 'faq') {
     body = `<div class="faq-list">
@@ -102,7 +101,6 @@ function renderSection({ id, heading, items, rail }, disclaimer) {
   }
 
   return `<section class="section section--${id}" id="${id}" aria-labelledby="${id}-title">
-        ${eyebrow}
         <h2 id="${id}-title">${html(heading)}</h2>
         <div class="section-content">
           ${body}

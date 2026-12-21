@@ -489,28 +489,6 @@ a {
   border: 0;
 }
 
-.section-eyebrow {
-  display: inline-flex;
-  align-items: center;
-  width: fit-content;
-  margin-bottom: .55rem;
-  background: linear-gradient(90deg, #f58546, #fa4749 48%, #f95fe0);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  font-size: .82rem;
-  font-weight: 600;
-  letter-spacing: .01em;
-  line-height: 1.4;
-}
-
-@media (forced-colors: active) {
-  .section-eyebrow {
-    background: none;
-    color: CanvasText;
-  }
-}
-
 .section h2 {
   margin-bottom: clamp(.95rem, 1.7vw, 1.4rem);
 }
@@ -772,24 +750,25 @@ a {
 
 .cta-panel {
   position: relative;
-  isolation: isolate;
   overflow: hidden;
   padding: clamp(1.5rem, 4.2vw, 3.25rem);
-  border: 1px solid transparent;
+  border: 1px solid var(--line);
   border-radius: 22px;
   background:
-    linear-gradient(var(--panel), var(--panel)) padding-box,
-    var(--brand-gradient) border-box;
+    radial-gradient(closest-side at 85% 0%, rgba(249, 95, 224, .16), transparent 70%),
+    radial-gradient(closest-side at 10% 100%, rgba(245, 133, 70, .12), transparent 70%),
+    var(--panel);
 }
 
 .cta-panel::before {
   position: absolute;
-  z-index: -1;
-  inset: 0;
-  background:
-    radial-gradient(closest-side at 85% 0%, rgba(249, 95, 224, .2), transparent 70%),
-    radial-gradient(closest-side at 10% 100%, rgba(245, 133, 70, .16), transparent 70%);
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 1px;
+  background: var(--brand-gradient);
   content: "";
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
   pointer-events: none;
 }
 
