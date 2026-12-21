@@ -41,15 +41,18 @@ export function renderSiteHeader(assetPath) {
   </header>`;
 }
 
-export function renderSiteFooter() {
+export function renderSiteFooter(assetPath) {
   return `<footer class="site-footer">
-    <nav class="site-container site-footer-links" aria-label="Footer">
-      ${footerGroups.map(([heading, links]) => `<div class="site-footer-group">
-        <h2>${heading}</h2>
-        <ul>
-          ${links.map(([label, url]) => `<li><a href="${url}">${label}</a></li>`).join('\n          ')}
-        </ul>
-      </div>`).join('\n      ')}
-    </nav>
+    <div class="site-container site-footer-inner">
+      <img class="site-footer-logo" src="${assetPath}/primeautomation-logo.svg" width="173" height="32" alt="Prime Automation">
+      <nav class="site-footer-links" aria-label="Footer">
+        ${footerGroups.map(([heading, links]) => `<div class="site-footer-group">
+          <h2>${heading}</h2>
+          <ul>
+            ${links.map(([label, url]) => `<li><a href="${url}">${label}</a></li>`).join('\n            ')}
+          </ul>
+        </div>`).join('\n        ')}
+      </nav>
+    </div>
   </footer>`;
 }

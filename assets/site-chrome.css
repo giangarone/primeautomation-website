@@ -104,6 +104,19 @@
   background: var(--panel, #0c0c0c);
 }
 
+.site-footer-inner {
+  display: grid;
+  grid-template-columns: minmax(8rem, .9fr) minmax(0, 3fr);
+  align-items: start;
+  gap: 1.75rem clamp(1.5rem, 4vw, 4rem);
+}
+
+.site-footer-logo {
+  display: block;
+  width: clamp(7.5rem, 40vw, 12rem);
+  height: auto;
+}
+
 .site-footer-links {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -158,6 +171,11 @@
   .site-nav {
     justify-content: flex-start;
     gap: .1rem 1rem;
+  }
+
+  .site-footer-inner {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
   }
 }
 

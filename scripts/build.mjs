@@ -210,7 +210,7 @@ ${schema}
       </article>
     </div>
   </main>
-  ${renderSiteFooter()}
+  ${renderSiteFooter(assetPath)}
 </body>
 </html>
 `;
