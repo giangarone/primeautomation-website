@@ -4,6 +4,9 @@
 }
 
 .site-header {
+  position: sticky;
+  z-index: 10;
+  top: 0;
   border-bottom: 1px solid var(--line, #2e2e2e);
   background: var(--background, #080808);
 }
@@ -85,14 +88,14 @@
   border: 1.5px solid transparent;
   background:
     linear-gradient(var(--background, #080808), var(--background, #080808)) padding-box,
-    linear-gradient(90deg, #f58546, #fa4749, #f95fe0, #5977e0) border-box;
+    var(--brand-gradient, linear-gradient(90deg, #f58546, #fa4749, #f95fe0, #5977e0)) border-box;
   color: var(--ink, #f7f7f7);
 }
 
 .site-account-button--primary:hover {
   background:
     linear-gradient(var(--panel-raised, #151515), var(--panel-raised, #151515)) padding-box,
-    linear-gradient(90deg, #f58546, #fa4749, #f95fe0, #5977e0) border-box;
+    var(--brand-gradient, linear-gradient(90deg, #f58546, #fa4749, #f95fe0, #5977e0)) border-box;
 }
 
 .site-footer {

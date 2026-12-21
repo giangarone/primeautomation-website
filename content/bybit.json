@@ -6,8 +6,7 @@
     "heading": "Bybit Trading Bot Strategy Development",
     "tagline": "Put your crypto trading ideas into defined rules.",
     "intro": [
-      "Prime Automation helps you move from a strategy idea to generated trading logic, historical testing and compatible automated execution. Explore custom crypto strategies without writing your own code.",
-      "Direct Bybit account execution is not currently supported. Live deployment requires a supported account and instrument."
+      "Prime Automation helps you move from a strategy idea to generated trading logic, historical testing and compatible automated execution. Explore custom crypto strategies without writing your own code. Direct Bybit account execution is not currently supported. Live deployment requires a supported account and instrument."
     ],
     "actions": [
       {

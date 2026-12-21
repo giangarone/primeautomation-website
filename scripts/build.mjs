@@ -20,6 +20,18 @@ const html = value => value.replace(/[&<>"']/g, char => ({
 const chevronDownIcon = '<svg viewBox="0 0 16 16" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.25 8 10.25 12 6.25"/></svg>';
 const arrowUpRightIcon = '<svg viewBox="0 0 16 16" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 11.5 11.5 4.5"/><path d="M5.5 4.5h6v6"/></svg>';
 
+const heroFacts = {
+  '/products/ai-trading-bot': ['No code required', 'Backtest + walk-forward', 'Crypto · Stocks · Futures'],
+  '/products/no-code-builder': ['No code required', 'Natural-language AI', 'Backtest + walk-forward'],
+  '/compare/primeautomation-vs-3commas': ['Side-by-side comparison', 'AI-assisted building', 'Crypto · Stocks · Futures'],
+  '/compare/primeautomation-vs-cryptohopper': ['Side-by-side comparison', 'Natural-language AI', 'Crypto · Stocks · Futures'],
+  '/use-cases/dca-bot': ['No code required', 'Backtest + walk-forward', 'Crypto · Stocks · Futures'],
+  '/use-cases/futures-bot': ['No code required', 'Backtest + walk-forward', 'CME futures via TradeStation'],
+  '/use-cases/grid-bot': ['No code required', 'Backtest + walk-forward', 'Crypto · Stocks · Futures'],
+  '/exchanges/binance': ['No code required', 'Backtest + walk-forward', 'Binance execution not supported'],
+  '/exchanges/bybit': ['No code required', 'Backtest + walk-forward', 'Bybit execution not supported'],
+};
+
 function link({ label, href }, style = 'text-link', icon = '→') {
   const localPath = paths.get(href);
   const target = localPath ? `../..${localPath}/` : href;
@@ -61,7 +73,22 @@ function renderItems(items, sectionId) {
   }).join('\n        ');
 }
 
-function renderSection({ id, heading, items }, disclaimer) {
+function renderSection({ id, heading, items, rail }, disclaimer) {
+  if (id === 'get-started') {
+    const action = items.at(-1);
+    return `<section class="section section--${id}" id="${id}" aria-labelledby="${id}-title">
+        <div class="cta-panel">
+          <h2 id="${id}-title">${html(heading)}</h2>
+          <div class="section-content">
+            ${renderItems(items.slice(0, -1), id)}
+            ${link(action, 'button button--primary')}
+            <p class="disclaimer"><strong>Disclaimer:</strong> ${html(disclaimer)}</p>
+          </div>
+        </div>
+      </section>`;
+  }
+
+  const eyebrow = rail && id !== 'faq' ? `<p class="section-eyebrow">${html(rail)}</p>` : '';
   let body;
   if (id === 'faq') {
     body = `<div class="faq-list">
@@ -70,16 +97,12 @@ function renderSection({ id, heading, items }, disclaimer) {
             <div class="faq-answer">${renderItems(answer, id)}</div>
           </details>`).join('\n          ')}
         </div>`;
-  } else if (id === 'get-started') {
-    const action = items.at(-1);
-    body = `${renderItems(items.slice(0, -1), id)}
-          ${link(action, 'button button--primary')}
-          <p class="disclaimer"><strong>Disclaimer:</strong> ${html(disclaimer)}</p>`;
   } else {
     body = renderItems(items, id);
   }
 
   return `<section class="section section--${id}" id="${id}" aria-labelledby="${id}-title">
+        ${eyebrow}
         <h2 id="${id}-title">${html(heading)}</h2>
         <div class="section-content">
           ${body}
@@ -87,8 +110,13 @@ function renderSection({ id, heading, items }, disclaimer) {
       </section>`;
 }
 
-function renderPage(page, canonical) {
+function renderPage(page, canonical, path) {
   const { hero, title, description, sections, disclaimer } = page;
+  const facts = heroFacts[path] ?? [];
+  const firstSection = sections.find(({ rail }) => rail);
+  const renderedSections = sections
+    .map(section => renderSection(section, disclaimer))
+    .join('\n        ');
   const faq = sections.find(section => section.id === 'faq');
   const structuredData = {
     '@context': 'https://schema.org',
@@ -161,8 +189,14 @@ ${schema}
               return link(action, 'button button--secondary', icon);
             }).join('\n            ')}
           </div>
+          ${facts.length ? `<ul class="hero-facts" aria-label="Page highlights">
+            ${facts.map(fact => `<li>${html(fact)}</li>`).join('\n            ')}
+          </ul>` : ''}
         </div>
       </div>
+      ${firstSection ? `<a class="hero-scroll" href="#${firstSection.id}" aria-label="Scroll to ${html(firstSection.rail)}">
+        <span aria-hidden="true">${chevronDownIcon}</span>
+      </a>` : ''}
     </header>
     <div class="shell reading-layout">
       <aside class="contents">
@@ -174,7 +208,7 @@ ${schema}
         </nav>
       </aside>
       <article class="article" aria-label="${html(hero.heading)}">
-        ${sections.map(section => renderSection(section, disclaimer)).join('\n        ')}
+        ${renderedSections}
       </article>
     </div>
   </main>
@@ -191,6 +225,6 @@ for (const page of pages) {
   }
   const dir = new URL(`.${path}/`, root);
   await mkdir(dir, { recursive: true });
-  await writeFile(new URL('index.html', dir), renderPage(page, page.canonical));
+  await writeFile(new URL('index.html', dir), renderPage(page, page.canonical, path));
 }
 console.log(`Built ${pages.length} Prime Automation pages.`);

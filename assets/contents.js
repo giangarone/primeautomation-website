@@ -1,3 +1,12 @@
+const header = document.querySelector('.site-header');
+if (header) {
+  const setHeaderHeight = () => {
+    document.documentElement.style.setProperty('--site-header-height', `${header.getBoundingClientRect().height}px`);
+  };
+  setHeaderHeight();
+  new ResizeObserver(setHeaderHeight).observe(header);
+}
+
 const contents = document.querySelector('.contents ul');
 const entries = Array.from(contents.querySelectorAll('a'), link => ({
   link,
